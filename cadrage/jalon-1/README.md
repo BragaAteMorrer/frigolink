@@ -14,7 +14,7 @@
 
 La [revue documentaire détaillée](terrain/preuves-secondaires.md) rassemble quatre enquêtes externes (3 231 participations cumulées, sans agrégation statistique) et des témoignages publics. OpinionWay/Smartway (1 008 adultes, 2023) rapporte que 95 % souhaitent davantage de remises sur les produits à date courte ; JBGD/Phenix (306 professionnels, 2021) relève que 39 % déclarent vendre des paniers via une application. FranceAgriMer/Interfel (95 professionnels, 800 consommateurs, 2025) identifie le déséquilibre offre-demande ; l'étude OpinionWay pour Perifem (1 022 adultes, publiée en 2026) indique que 25 % souhaitent une information sur les stocks en temps réel. Caroline Vignaud (directrice Food & RSE, FoodChéri) rapporte en mai 2024 l'abandon du déploiement des frigos connectés face à une faible fréquentation et au gaspillage. Les avis publics évoquent également la variabilité des paniers et la charge commerçant. Conclusion : tester la précommande et la densité locale avant le matériel. **Aucun entretien ni réponse propre au groupe n'est documenté.** Ces sources secondaires ne satisfont pas à elles seules l'exigence d'enquête primaire.
 
-**Preuves et méthode :** [sources, effectifs, résultats et limites](terrain/preuves-secondaires.md) · [questionnaire consommateurs](terrain/questionnaire-consommateurs.md) · [guide d'entretiens](terrain/guide-entretiens.md) · [registre de preuves](terrain/registre-preuves.csv). Aucun compte rendu nominatif sans accord.
+**Preuves et méthode :** [index des preuves publiques et de leur provenance](terrain/index-preuves.md) · [sources, effectifs, résultats et limites](terrain/preuves-secondaires.md) · [questionnaire consommateurs](terrain/questionnaire-consommateurs.md) · [guide d'entretiens](terrain/guide-entretiens.md) · [registre de preuves](terrain/registre-preuves.csv). Aucun compte rendu nominatif sans accord.
 
 ## 3. Carte des parties prenantes
 
@@ -55,4 +55,4 @@ Un commerce n’alimentera pas durablement un frigo sans acheteurs ; sans produi
 - [Abdulrahman Abdulrahman Adam](abdulrahman-adam-abdulrahman-contribution-critique.md)
 - [Déclaration d’usage de l’IA](declaration-ia.md)
 
-Sources consultées le 9 décembre 2026. [Consignes officielles J1](https://learn.glassworks.tech/projet-fil-rouge-2027/livrables/cadrage/j1). Les trois fiches doivent être complétées individuellement avant le rendu.
+Sources consultées le 9 décembre 2026. [Consignes officielles J1](https://learn.glassworks.tech/projet-fil-rouge-2027/livrables/cadrage/j1). Les trois fiches sont préremplies ; les contributions attestées sont distinguées des réflexions proposées. Chaque membre doit corriger et valider personnellement sa fiche et la déclaration IA avant le rendu.
