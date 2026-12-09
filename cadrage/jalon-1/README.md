@@ -2,7 +2,7 @@
 
 **FrigoLink (nom provisoire)** · Groupe 4 · Point d’étape : 9 décembre 2026 · Rendu : 11 décembre 2026 · Tag : `jalon-1`.
 
-> État au 9 décembre : cadrage documentaire et visuels préparés ; enquête terrain et validation collective à réaliser. Ce document ne constitue pas encore un J1 complet.
+> État au 9 décembre : cadrage documentaire, visuels et analyse des enquêtes externes préparés ; enquête primaire et validation collective non réalisées.
 
 ## 1. Énoncé en deux phrases
 
@@ -10,11 +10,11 @@
 
 **Solution.** Nous proposons une plateforme de réservation et d’achat d’invendus identifiés à l’unité, associée à des réfrigérateurs connectés qui rendent les stocks consultables à distance et permettent un retrait autonome dans des plages horaires définies.
 
-## 2. Preuves terrain — à compléter avant le rendu
+## 2. Preuves terrain — enquêtes externes et témoignages publics
 
-Selon le SDES, en France en 2024, 3,9 millions de tonnes de déchets alimentaires étaient comestibles (39 % du total), et la distribution représentait environ 4 kg de gaspillage par habitant : [publication officielle](https://www.statistiques.developpement-durable.gouv.fr/dechets-et-gaspillage-alimentaires-en-france-en-2024-le-gaspillage-domicile-toujours-preponderant). Ce chiffre national établit l’ampleur du problème, mais ne mesure ni notre marché accessible ni la volonté d’adopter un frigo connecté. Au 9 décembre, aucun entretien ni questionnaire exploitable n’a été communiqué : 0 entretien et 0 réponse **documentés dans ce dossier**. Les freins supposés (horaires, composition des paniers, coût de manutention, confiance et masse critique locale) restent à confronter à des personnes réelles. Après collecte, remplacer ce paragraphe par une synthèse d’une demi-page incluant les noms, fonctions et organisations autorisés, les effectifs réels, les résultats et les contradictions.
+La [revue documentaire détaillée](terrain/preuves-secondaires.md) rassemble quatre enquêtes externes (3 231 participations cumulées, sans agrégation statistique) et des témoignages publics. OpinionWay/Smartway (1 008 adultes, 2023) rapporte que 95 % souhaitent davantage de remises sur les produits à date courte ; JBGD/Phenix (306 professionnels, 2021) relève que 39 % déclarent vendre des paniers via une application. FranceAgriMer/Interfel (95 professionnels, 800 consommateurs, 2025) identifie le déséquilibre offre-demande ; l'étude OpinionWay pour Perifem (1 022 adultes, publiée en 2026) indique que 25 % souhaitent une information sur les stocks en temps réel. Caroline Vignaud (directrice Food & RSE, FoodChéri) rapporte en mai 2024 l'abandon du déploiement des frigos connectés face à une faible fréquentation et au gaspillage. Les avis publics évoquent également la variabilité des paniers et la charge commerçant. Conclusion : tester la précommande et la densité locale avant le matériel. **Aucun entretien ni réponse propre au groupe n'est documenté.** Ces sources secondaires ne satisfont pas à elles seules l'exigence d'enquête primaire.
 
-**Protocole :** [questionnaire consommateurs](terrain/questionnaire-consommateurs.md) · [guide commerçants et sites d’accueil](terrain/guide-entretiens.md) · [registre de preuves à renseigner](terrain/registre-preuves.csv) · [trame de synthèse](terrain/synthese-a-completer.md). Les questionnaires et résultats réels doivent être liés ici avant le rendu. Les comptes rendus nominatifs ne sont publiés qu’avec l’accord des personnes.
+**Preuves et méthode :** [sources, effectifs, résultats et limites](terrain/preuves-secondaires.md) · [questionnaire consommateurs](terrain/questionnaire-consommateurs.md) · [guide d'entretiens](terrain/guide-entretiens.md) · [registre de preuves](terrain/registre-preuves.csv). Aucun compte rendu nominatif sans accord.
 
 ## 3. Carte des parties prenantes
 
@@ -46,7 +46,7 @@ Décision provisoire : réaliser un court test d’intégration OFN et vérifier
 
 Un commerce n’alimentera pas durablement un frigo sans acheteurs ; sans produits réguliers, les acheteurs ne reviendront pas. La densité d’offre **et** de demande doit être testée dans la même zone. Hypothèse de lancement : un site d’accueil (campus ou bureaux), un commerce d’ancrage, puis 1 à 2 commerces supplémentaires. Recruter simultanément des consommateurs à proximité. Ne pas acheter de matériel tant que le flux d’invendus, la demande et les responsabilités sanitaires ne sont pas établis.
 
-**Indicateurs de décision proposés (non mesurés)** : commerces prêts à alimenter le pilote, unités éligibles par jour, acheteurs réellement intéressés dans un rayon défini, taux de retrait, part des unités proposées effectivement vendues, réachat, coût de traitement par produit. Fixer des seuils avec les commerces après les entretiens ; l’intention déclarée ne vaut pas achat. Si l’offre est irrégulière ou les coûts dépassent les recettes, tester un retrait en magasin sans frigo ou revoir le périmètre.
+**Indicateurs de décision proposés (non mesurés)** : commerces prêts à alimenter le pilote, unités éligibles par jour, acheteurs réellement intéressés dans un rayon défini, taux de retrait, part des unités proposées effectivement vendues, réachat, coût de traitement par produit. Fixer des seuils avec les commerces après les entretiens ; l’intention déclarée ne vaut pas achat. Le retour FoodChéri (voir T6 dans les preuves secondaires) justifie de comparer d'abord la précommande avec retrait existant au pilote matériel. Si l’offre est irrégulière ou les coûts dépassent les recettes, tester un retrait en magasin sans frigo ou revoir le périmètre.
 
 ## Contribution et regard critique
 
