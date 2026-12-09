@@ -4,6 +4,8 @@
 
 > État au 9 décembre : cadrage documentaire, visuels et analyse des enquêtes externes préparés ; enquête primaire et validation collective non réalisées.
 
+[Retours du professeur au point d’étape du 9 décembre et suites proposées](retours/2026-12-09-point-etape.md)
+
 ## 1. Énoncé en deux phrases
 
 **Problème.** Les commerces alimentaires ont du mal à écouler leurs invendus encore consommables et les acheteurs à trouver des offres abordables adaptées à leurs besoins, parce que la demande, la visibilité des produits et les horaires de retrait ne coïncident pas toujours, ce qui entraîne des pertes de denrées et de chiffre d’affaires (kg et euros par commerce et par semaine à mesurer).
