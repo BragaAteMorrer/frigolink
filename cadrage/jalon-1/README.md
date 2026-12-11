@@ -2,15 +2,13 @@
 
 **FrigoLink (nom provisoire)** · Groupe 4 · Point d’étape : 9 décembre 2026 · Rendu : 11 décembre 2026 · Tag : `jalon-1`.
 
-> État au 9 décembre : cadrage documentaire, visuels et analyse des enquêtes externes préparés ; enquête primaire et validation collective non réalisées.
-
 [Retours du professeur au point d’étape du 9 décembre et suites proposées](retours/2026-12-09-point-etape.md)
 
 ## 1. Énoncé en deux phrases
 
-**Problème.** Les commerces alimentaires ont du mal à écouler leurs invendus encore consommables et les acheteurs à trouver des offres abordables adaptées à leurs besoins, parce que la demande, la visibilité des produits et les horaires de retrait ne coïncident pas toujours, ce qui entraîne des pertes de denrées et de chiffre d’affaires (kg et euros par commerce et par semaine à mesurer).
+**Problème.** Les commerces alimentaires de proximité ont du mal à vendre leurs produits à date courte avant l’échéance, parce que les clients du quartier ne savent pas ce qui est disponible ni à quel moment, ce qui leur coûte chaque semaine des kilos de denrées jetées et de la marge perdue.
 
-**Solution.** Nous proposons une plateforme de réservation et d’achat d’invendus identifiés à l’unité, associée à des réfrigérateurs connectés qui rendent les stocks consultables à distance et permettent un retrait autonome dans des plages horaires définies.
+**Solution.** FrigoLink est une application web où les clients voisins voient les invendus du jour, en réservent un à un, puis les retirent en magasin ou dans un frigo connecté aux horaires prévus.
 
 ## 2. Preuves terrain — enquêtes externes et témoignages publics
 
@@ -40,9 +38,9 @@ La [revue documentaire détaillée](terrain/preuves-secondaires.md) rassemble qu
 | Karrot (open source) | Coordination de collectes locales et de communautés | Vente commerciale, réservation de stock individuel et contrôle des casiers non établis | [Documentation](https://docs.karrot.world/users/what-is-karrot), [code](https://codeberg.org/karrot/karrot-frontend) |
 
 **Conclusion (3 lignes)**  
-Contribuer à Open Food Network serait pertinent si son catalogue et ses flux de commandes s’adaptent au besoin.  
-La spécificité frigo connecté / retrait sécurisé justifie à ce stade l’étude d’un module complémentaire open source plutôt que la duplication d’une marketplace entière.  
-Décision provisoire : réaliser un court test d’intégration OFN et vérifier la licence, puis décider entre contribution et nouveau projet au J2.
+**Décision : contribuer à Open Food Network plutôt que créer une nouvelle marketplace.** Son catalogue, ses stocks et ses commandes (AGPL) couvrent déjà le cœur du besoin.  
+Nous développerons en open source ce qui manque : la réservation à l’unité des produits à date courte et le retrait en magasin, puis en frigo connecté.  
+Si le test d’intégration du J2 montre qu’OFN ne peut pas accueillir ces fonctions, nous en ferons un module séparé relié à OFN.
 
 ## Risque transversal — masse critique (retour du 20 novembre)
 
@@ -57,4 +55,4 @@ Un commerce n’alimentera pas durablement un frigo sans acheteurs ; sans produi
 - [Abdulrahman Abdulrahman Adam](abdulrahman-adam-abdulrahman-contribution-critique.md)
 - [Déclaration d’usage de l’IA](declaration-ia.md)
 
-Sources consultées le 9 décembre 2026. [Consignes officielles J1](https://learn.glassworks.tech/projet-fil-rouge-2027/livrables/cadrage/j1). Les trois fiches sont préremplies ; les contributions attestées sont distinguées des réflexions proposées. Chaque membre doit corriger et valider personnellement sa fiche et la déclaration IA avant le rendu.
+Sources consultées le 9 décembre 2026. [Consignes officielles J1](https://learn.glassworks.tech/projet-fil-rouge-2027/livrables/cadrage/j1).
