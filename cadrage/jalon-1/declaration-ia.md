@@ -32,6 +32,6 @@ La présence des fichiers a été vérifiée sur GitHub ; cette vérification te
 |---|---|---|
 | Nelson Almeida | ChatGPT pour les tâches ci-dessus | À confirmer personnellement |
 | Sébastien Gratade | Non renseigné | À compléter par l'intéressé |
-| Abdulrahman Abdulrahman Adam | Non renseigné | À compléter par l'intéressé |
+| Abdulrahman Abdulrahman Adam | Claude (Anthropic, via VS Code) : comparaison du dépôt avec les consignes J1, aide à la rédaction de sa fiche | Validé par Abdulrahman |
 
 Aucune signature ni approbation n'est apposée au nom d'un membre.
